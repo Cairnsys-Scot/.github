@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="brand/logo/Zentron%20Systems.png" alt="Zentron Systems logo" width="480">
+  <img src="./logo.png" alt="Zentron Systems" width="480">
 </p>
 
 # Zentron Systems
