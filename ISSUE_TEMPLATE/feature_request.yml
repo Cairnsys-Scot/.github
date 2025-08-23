@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest an idea
+labels: [enhancement]
+body:
+- type: textarea
+  id: problem
+  attributes: {label: Problem to solve}
+- type: textarea
+  id: proposal
+  attributes: {label: Proposal / scope}
+- type: checkboxes
+  id: impact
+  attributes:
+    label: Impact
+    options:
+      - label: Improves safety
+      - label: Improves reliability
+      - label: Simplifies build
+      - label: Reduces cost
