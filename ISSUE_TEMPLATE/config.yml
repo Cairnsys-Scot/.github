@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General questions / design talk
+    url: https://github.com/orgs/zentron-systems/discussions
+    about: Use Discussions for non-bug topics.
+  - name: Security vulnerability
+    url: https://github.com/zentron-systems/.github/security/policy
+    about: Report security issues privately.
