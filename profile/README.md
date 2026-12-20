@@ -6,7 +6,7 @@
 
 **Standing against enshittification.**
 
-Standing against enshittification. Putting users back in control by fighting back against planned obsolescence, erosion of ownership and silly subscriptions.
+Cairnsys puts users back in control by fighting back against planned obsolescence, erosion of ownership and silly subscriptions.
 
 Here, old products are brought back to life and new products are created with a focus on no nonsense EV power train components and renewable energy systems.
 
