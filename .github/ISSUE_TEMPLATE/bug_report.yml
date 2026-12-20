@@ -4,7 +4,7 @@ labels: [bug]
 body:
 - type: textarea
   id: desc
-  attributes: {label: What happened?, description: Clear and concise description}
+  attributes: {label: "What happened?", description: Clear and concise description}
   validations: {required: true}
 - type: textarea
   id: steps
@@ -15,3 +15,4 @@ body:
 - type: textarea
   id: evidence
   attributes: {label: Photos/logs/scope shots}
+
