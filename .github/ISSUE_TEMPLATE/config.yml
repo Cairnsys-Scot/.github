@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support guidelines
+    url: https://github.com/Cairnsys-Scot/.github/blob/main/SUPPORT.md
+    about: Check what help is available before opening an issue.
