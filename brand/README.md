@@ -1,7 +1,5 @@
-# Zentron Systems Brand Assets
+# Cairnsys brand assets
 
-All files in this folder are **All Rights Reserved** (see `../BRAND-ASSETS-LICENSE.md`).
-Do not use the Z logo or the “Zentron Systems” word mark in product names, logos, or marketing
-without written permission.
+The [current Cairnsys logo](../profile/logo.png) appears on the organisation profile. See the [brand assets licence](../BRAND-ASSETS-LICENSE.md) and [trademark policy](../TRADEMARK_POLICY.md) before using the name or artwork.
 
-The text-only compatibility badge in `brand/badges/` may be used **only** under `TRADEMARK_POLICY.md`.
+The Zentron Systems artwork in [logo](logo/) and [badges](badges/) is historical. The old badge does not indicate compatibility with Cairnsys projects.
