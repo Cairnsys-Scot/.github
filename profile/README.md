@@ -6,13 +6,13 @@
 
 **Standing against enshittification.**
 
-You should be able to keep using the things you own. A browser update, a discontinued service or a new subscription should never turn working hardware into waste.
+Standing against enshittification. Putting users back in control by fighting back against planned obsolescence, erosion of ownership and silly subscriptions.
 
-At Cairnsys we bring older products back to life and design new hardware for electric vehicle powertrains and renewable energy systems. We want people to be able to understand, repair and improve what they own.
+Here, old products are brought back to life and new products are created with a focus on no nonsense EV power train components and renewable energy systems.
 
 ## Cairnsys Legacy IP Camera Revival
 
-Many older IP cameras still work, but features such as audio depend on browser plug-ins that have long since disappeared. Our first project brings those features back to modern desktop and mobile browsers, starting with live audio and clearer camera controls.
+Many older IP cameras worked in the days of Windows 7 and activex, but features such as audio depend on browser plug-ins that have long since disappeared. By patching old firmware, these cameras are brought back to life here. 
 
 ## Get involved
 
