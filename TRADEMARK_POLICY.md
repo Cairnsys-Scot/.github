@@ -1,31 +1,19 @@
-# Trademark & Brand Policy
+# Cairnsys trademark and brand policy
 
-This policy lets third parties describe compatibility with Zentron Systems while avoiding confusion.
+You may use the Cairnsys name in plain text to describe compatibility accurately. Identify the specific project and version where possible. Do not use the pyramid logo, imitate Cairnsys branding or imply endorsement, certification, partnership or official support.
 
-## Nominative references (allowed without permission)
-You may use the words “Zentron Systems” to truthfully describe compatibility (e.g., “compatible with Zentron Systems open hardware”),
-provided you do not:
-- Use the Z logo or mimic Zentron Systems’ visual identity,
-- Suggest endorsement, partnership, or official status,
-- Use “Zentron Systems” as part of your product/company name or domain.
+## Product labels and attribution
 
-## Preferred compatibility wording
-To reduce confusion, we recommend the phrasing **“Zentron-Systems based”** or **“Compatible with Zentron Systems.”**
+Use **Based on Cairnsys** for a derivative design or **Compatible with Cairnsys** for an independently designed product that works with a named Cairnsys project. Use these labels only when all of the following conditions are met.
 
-You may label a product as **Zentron-Systems based** or **Compatible with Zentron Systems** if all of the following are true:
-1. **License compliance:** You comply with the upstream licenses (CERN-OHL-W for hardware, Apache-2.0 for firmware, CC BY 4.0 for docs), including preserving notices and providing source where required.
-2. **Attribution:** In user-facing documentation (README, manual, or product page) include:
-   > *“Zentron Systems-based open hardware. Source: https://github.com/zentron-systems (CERN-OHL-W, Apache-2.0, CC BY 4.0). Not affiliated with or endorsed by Zentron Systems.”*
-3. **Physical marking (when feasible):** On the PCB silkscreen **or** enclosure/packaging include:
-   > *“Zentron-Systems based • zentron-systems”*
-   If space is too limited, place this on packaging or a quick-start card.
-4. **No endorsement claims:** Do not imply approval, certification, or support from Zentron Systems.
-5. **Distinct branding:** Do not use the Z logo or create a confusingly similar mark.
-6. **Safety & quality:** Products must not be unsafe or deceptive. Zentron Systems may object to misleading or dangerous uses.
+1. Follow the licences for the materials you use. These may include CERN-OHL-W for hardware, Apache-2.0 for firmware and CC BY 4.0 for documentation. Preserve required notices and supply source where required.
+2. Name the upstream project in your manual, README or product page. Link to its source, identify the applicable licences and clearly state that Cairnsys does not endorse your product.
+3. Where feasible, put the compatibility or attribution statement and source reference on the PCB or enclosure. If space is limited, use the packaging or a quick-start card.
+4. Use your own distinct branding. Do not suggest that Cairnsys has approved, tested or certified your product.
+5. Do not use these labels on unsafe products or make misleading claims.
 
-## Prohibited uses
-- Using “Zentron Systems” in your product or company name.
-- Modifying or re-colouring the Z logo.
-- Presenting your product as “official” without written permission.
+## Restricted uses
 
-*These marks are unregistered at present; this policy does not grant any rights in the logo or word marks.*
+Do not include Cairnsys in your product name, company name or domain, modify or recolour the logo, or present a product as official without written permission.
+
+This policy permits the factual references described above. It does not grant a general licence to the Cairnsys name or artwork.

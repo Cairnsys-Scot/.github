@@ -1,5 +1,5 @@
-# Trademarks
-“ZENTRON SYSTEMS™” and the Z logo are trademarks of Zentron Systems.
-They are not licensed under the open-source licenses. See `TRADEMARK_POLICY.md`.
+# Cairnsys trademarks
 
-Note: These marks are currently unregistered. Rights are asserted under passing-off/unfair competition laws. Registration may be sought in future.
+The **Cairnsys** name and **pyramid logo** identify Cairnsys projects. Project licences do not grant rights to use these marks as your own branding.
+
+See the [trademark policy](TRADEMARK_POLICY.md) for compatibility statements and the [brand assets licence](BRAND-ASSETS-LICENSE.md) for artwork restrictions.

@@ -1,6 +1,9 @@
-# Brand Assets (All Rights Reserved)
+# Cairnsys brand assets
 
-The Zentron Systems Z logo and the word mark “ZENTRON SYSTEMS™” are © Zentron Systems. All rights reserved.
-No use in product names, logos, app icons, or marketing without written permission.
+**All rights reserved.**
 
-Nominative statements like “compatible with Zentron Systems” are allowed only if you follow `TRADEMARK_POLICY.md`.
+The Cairnsys name, word mark and pyramid logo are excluded from the open licences that cover project documentation, software and hardware. This includes the logo displayed on the [organisation profile](profile/README.md).
+
+Written permission is required to use these assets in product names, logos, app icons or marketing, except for factual references permitted by the [trademark policy](TRADEMARK_POLICY.md).
+
+The original restrictions on archived Zentron Systems artwork and badges remain in effect. Those files do not represent the current Cairnsys brand.

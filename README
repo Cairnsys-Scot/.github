@@ -1,3 +1,10 @@
-## Trademarks
-“ZENTRON SYSTEMS™” and the Z logo are trademarks of Zentron Systems. They are not licensed under the open-source licenses.
-See `TRADEMARK_POLICY.md` for permitted compatibility wording.
+Cairnsys organisation profile and community files
+
+The public profile is in profile/README.md. The current logo is in profile/logo.png.
+
+See CONTRIBUTING.md for contributions, SUPPORT.md for help and SECURITY.md for
+private vulnerability reporting.
+
+The text in this repository is licensed under CC BY 4.0 as described in LICENSE.
+Brand assets and trademarks are excluded. See BRAND-ASSETS-LICENSE.md,
+TRADEMARKS.md and TRADEMARK_POLICY.md for details.
